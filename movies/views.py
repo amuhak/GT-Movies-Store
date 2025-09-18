@@ -13,6 +13,12 @@ def index(request):
     return render(request, "movies/index.html", {"template_data": template_data})
 
 
+def top_comments(request):
+    reviews = Review.objects.all().order_by("-date")
+    template_data = {"title": "Top Comments", "reviews": reviews}
+    return render(request, "movies/top_comments.html", {"template_data": template_data})
+
+
 def show(request, id):
     movie = Movie.objects.get(id=id)
     reviews = Review.objects.filter(movie=movie)
