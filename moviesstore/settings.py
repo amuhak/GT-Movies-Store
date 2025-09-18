@@ -26,7 +26,7 @@ SECRET_KEY = "django-insecure-rdv(dbz&p*x40hjl4gjc0&9pqek-0k-fk7m3o#9t!d3!v+9q(s
 # SECURITY WARNING: don't run with debug turned on in production!
 DEBUG = True
 
-ALLOWED_HOSTS = []
+ALLOWED_HOSTS = ['*']
 
 
 # Application definition
